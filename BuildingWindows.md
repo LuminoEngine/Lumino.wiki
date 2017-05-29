@@ -3,31 +3,47 @@
 
 必要条件
 --------------------
-- Visual Studio 2015
-- [Cmake 3.0](https://cmake.org/)
+- Visual Studio 2017
+- [Cmake 3.0+](https://cmake.org/)
 
-ソースコードを取得する
+
+ビルド手順
 --------------------
-git リポジトリをクローンし、サブモジュールを更新することで依存するモジュールを取得します。
 
-``````````
-git clone https://github.com/lriki/Lumino.git
-cd Lumino
-git submodule update --init
-``````````
+### タスクランナーを起動する
+Lumino は複雑なビルド手順を自動化するためのタスクランナーを用意しています。
+(付け焼刃感がものすごいのでもっといいツールがあったら変えるかも・・・)
 
-Visual Studio プロジェクトを作成する
---------------------
-cmake を使用して、Visual Studio プロジェクトファイル (.sln と .vcxproj) を作成します。
+Visual Studio で LuminoBuild.sln を開き [Ctrl+F5] などでプログラムを起動します。
 
-``````````
-mkdir build
-cd build
-cmake -G "Visual Studio 14 2015" ..
-``````````
+![](img/2017-05-29_19h12_18.png)
 
-Visual Studio プロジェクトをビルドする
---------------------
-Visual Studio で build/Lumino.sln を開き、[Ctrl+Shift+B] などでビルドを実行します。
 
-ビルド後、ライブラリファイルは lib/Release (or lib/Debug) フォルダに出力されます。
+
+### 依存ファイルを準備する
+コマンド `setup` を入力します。
+
+ビルドに必要なツールやライブラリがダウンロードされます。
+
+
+### C++ ライブラリをビルドする
+コマンド `cpp-b` を入力します。
+
+
+### C++ 配布用パッケージを作る
+コマンド `cpp-p` を入力します。
+
+ファイルは `Package/Release/Lumino` 以下に出力されます。
+例えば、Visual Studio 2017 向けのパッケージは `Package/Release/Lumino/MSVC2017` です。
+
+このまま Lumino を使用する場合、インクルードパスとライブラリパスは以下のパスを参照してください。
+- `Package/Release/Lumino/MSVC2017/Include`
+- `Package/Release/Lumino/MSVC2017/Lib`
+
+
+### インストーラを作る
+コマンド `installer` を入力します。
+
+ファイルは `Package/Release/Lumino` 以下に出力されます。
+
+
