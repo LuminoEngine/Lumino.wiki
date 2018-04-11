@@ -1,8 +1,6 @@
-﻿Lumino
+﻿Home
 ====================
-Lumino はリアルタイムグラフィックスアプリケーションのためのvオープンソースフレームワークです。現在は主にゲーム開発を支援するためのゲームエンジンとして開発を進めています。
 
+To create, as a open source project, 2D/3D graphics toolkit for digital art programming that can be used transparently in cross platform and multi programming languages.
 
-ビルド方法
---------------------
-- [Windows](BuildingWindows)
+* [Project Roadmap](ProjectRoadmap)

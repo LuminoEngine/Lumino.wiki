@@ -1,7 +1,5 @@
-#### Getting Started
+# Getting Started
 
-[Home](Home)  
+[Home](Home)
 
-#### How to build
-
-[Windows](BuildingWindows)  
+[Project Roadmap](ProjectRoadmap)
