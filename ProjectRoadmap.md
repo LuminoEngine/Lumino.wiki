@@ -1,4 +1,4 @@
-﻿ProjectRoadmap
+﻿Roadmap
 ====================
 
 0.20.0
@@ -209,7 +209,6 @@ Core ライブラリの主要機能の移行作業。
 * Locale
 * RefObject
 * ElapsedTimer
-* Delegate
 * Event
 * Optional
 * Result
