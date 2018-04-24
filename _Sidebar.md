@@ -3,3 +3,5 @@
 [Home](Home)
 
 [Roadmap](ProjectRoadmap)
+
+[CodingGuideline](CodingGuideline)
