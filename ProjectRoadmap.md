@@ -178,7 +178,7 @@ HLSL を入力としたシェーダのトランスコンパイラを作成する
 * iOS
 * Windows
 * Mac
-* Linux
+* ~~Linux~~
 
 ### Framework
 * Application
