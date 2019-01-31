@@ -161,7 +161,7 @@ LowLevel なグラフィックス機能を実装する。
 HLSL を入力としたシェーダのトランスコンパイラを作成する。
 
 ### Graphics module
-* DirectX driver
+* ~~DirectX driver~~
 
 ### Shader module
 * Shader
