@@ -148,13 +148,13 @@ LowLevel なグラフィックス機能を実装する。
 * VertexDeclaration
 * IndexBuffer
 * Texture2D
-* Texture3D
+* ~~Texture3D~~
 * RenderTargetTexture
 * RenderingThread
 * GraphicsContext
 * GeometryStructs
 * Bitmap
-
+* Vulkan driver
 
 0.7.0
 --------------------
