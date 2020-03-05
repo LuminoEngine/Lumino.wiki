@@ -127,13 +127,16 @@ UI モジュールに必要な Core ライブラリ側の実装を追加する�
 * RenderFeature (BasicShape, Text, Sprite...)
 * ImageEffect
 
+### Language bindings
+* HSP
+
 
 0.9.0
 --------------------
 複数プログラミング言語対応のためのトランスコンパイラを作成する。
 
-* C#(.NET)
-* Python
+* ~~C#(.NET)~~
+* ~~Python~~
 * Ruby
 
 
