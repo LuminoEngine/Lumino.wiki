@@ -1,7 +1,3 @@
-# Getting Started
+# Draft
 
-[Home](Home)
-
-[Roadmap](ProjectRoadmap)
-
-[CodingGuideline](CodingGuideline)
+[Core module](Core module)
