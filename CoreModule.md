@@ -9,6 +9,33 @@ LuminoCore には様々な機能が含まれていますが、実装途中であ
 文字列
 ----------
 
+`ln::String` クラスで文字列を扱います。 `ln::String` は UTF-32 (char32_t) で文字列を保持します。UTF-32 の文字や文字列リテラルには、`U'A'`, `U"ABC"` のように U プレフィックスを付けます。
+
+```cpp
+ln::String s = U"Hello!";
+std::cout << s;
+```
+
+
+
+書式指定文字列
+----------
+
+`ln::format()` を使うことで、書式指定文字列を使用した文字列の整形や、数値からの変換ができます。
+
+```cpp
+ln::format(U"Hello, {}!", U"World");  // => "Hello, World!"
+ln::format(U"{:08d}.txt", 12345);     // => "00012345.txt"
+ln::format(U"0x{:x}", 255);           // => "0xff"
+ln::format(U"0x{:04X}", 255);         // => "0x00FF"
+```
+
+書式文字列の構文は [fmt](https://fmt.dev/latest/syntax.html) ライブラリと同様です。
+
+
+
+
+
 
 
 
