@@ -1,3 +1,3 @@
 # Draft
 
-[Core module](Core module)
+[Core module](CoreModule)
