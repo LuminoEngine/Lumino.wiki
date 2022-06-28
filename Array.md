@@ -8,7 +8,7 @@
 
 ```cpp
 // 偶数を取り出す
-Array<int> ary1 = { 1, 2, 3, 4, 5 };
+Array<int> ary1 = { 1, 2, 3, 4, 5, 6 };
 Array<int> ary2 = ary1.filter([](int x) { return x % 2 == 0; });
 // ary2 => [2, 4, 6]
 ```
