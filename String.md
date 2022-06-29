@@ -23,7 +23,7 @@ std::cout << str; // => "Hello, world!"
 ----------
 
 ```cpp
-ln::String str = "ABC";
+ln::String str = U"ABC";
 
 if (str.isEmpty()) {
     // 空である
@@ -31,7 +31,7 @@ if (str.isEmpty()) {
 ```
 
 ```cpp
-ln::String str = "ABC";
+ln::String str = U"ABC";
 
 if (str) {
     // 空ではない
