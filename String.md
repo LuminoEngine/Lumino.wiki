@@ -8,6 +8,16 @@ ln::String s = U"Hello!";
 std::cout << s;
 ```
 
+文字列を連結する
+----------
+
+```cpp
+ln::String str = U"Hello";
+str += U", ";
+str = str + U"world!";
+
+std::cout << str; // => "Hello, world!"
+```
 
 文字列が空かどうかを確認する
 ----------
