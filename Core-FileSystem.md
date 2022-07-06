@@ -10,6 +10,7 @@
 auto result = ln::FileSystem::readAllText(U"file.txt");
 if (!result) {
     // Access error.
+    return;
 }
 ln::String str = *result;
 ```
@@ -23,6 +24,7 @@ ln::String str = U"Contents.";
 auto result = ln::FileSystem::writeAllText(U"file.txt", str);
 if (!result) {
     // Access error.
+    return;
 }
 ```
 
