@@ -66,7 +66,13 @@ ln::format(U"0x{:04X}", 255);         // => "0x00FF"
 
 書式文字列の構文は [fmt](https://fmt.dev/latest/syntax.html) ライブラリと同様です。
 
+文字列の一部を取り出す {#a-substr}
+----------
 
+```
+ln::String s1 = U"abcdef";
+ln::String s2 = s.substr(2, 3);      // => "cde";
+```
 
 
 
