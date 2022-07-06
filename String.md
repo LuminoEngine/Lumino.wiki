@@ -11,12 +11,22 @@ std::cout << s;
 文字列を連結する
 ----------
 
+`+=` や `+` 演算子を使うのが簡単です。
+
 ```cpp
 ln::String str = U"Hello";
 str += U", ";
 str = str + U"world!";
 
 std::cout << str; // => "Hello, world!"
+```
+
+長い文字列を連結する場合、上記のような演算子よりも concat を使用すると高速に連結できます。
+
+```cpp
+ln::String str = ln::String::concat(U"LongString1", U"-", U"LongString2");
+
+std::cout << str; // => "LongString1-LongString2"
 ```
 
 文字列が空かどうかを確認する
