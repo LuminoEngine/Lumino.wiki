@@ -44,6 +44,47 @@ Unit unit;
 ln::JsonSerializer::deserialize(json, &unit);
 ```
 
+バージョン付け
+----------
+
+```cpp
+struct Unit {
+    ln::String name; // 名前
+    int hp;          // 体力
+
+    LN_SERIALIZE_VERSION(2)
+    void serialize(ln::Archive& ar) {
+        ar & LN_NVP(name);
+        ar & LN_NVP(hp);
+        if (ar.version() < 2) {
+            // バージョンが 2 より前のデータを読み込んだ時の処理
+        }
+    }
+};
+```
+
+保存・復元処理を分ける
+----------
+
+```cpp
+struct Unit {
+    ln::String name; // 名前
+    int hp;          // 体力
+
+    LN_SERIALIZE_VERSION(2)
+    void serialize(ln::Archive& ar) {
+        ar & LN_NVP(name);
+        ar & LN_NVP(hp);
+        if (ar.isSaving()) {
+            // 保存時の処理
+        }
+        else {
+            // 復元時の処理
+        }
+    }
+};
+```
+
 Object の派生クラスのシリアライズ
 ----------
 
