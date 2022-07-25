@@ -71,7 +71,6 @@ struct Unit {
     ln::String name; // 名前
     int hp;          // 体力
 
-    LN_SERIALIZE_VERSION(2)
     void serialize(ln::Archive& ar) {
         ar & LN_NVP(name);
         ar & LN_NVP(hp);
