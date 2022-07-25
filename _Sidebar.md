@@ -6,3 +6,4 @@
   - [動的配列](Array)
   - [ファイルパス](Path)
   - [ファイルシステム](Core-FileSystem)
+  - [シリアライズ](Core-Serialize)
