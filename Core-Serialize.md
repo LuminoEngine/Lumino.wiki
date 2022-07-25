@@ -84,6 +84,26 @@ struct Unit {
 };
 ```
 
+エラー処理
+----------
+
+serialize() 内で問題を見つけた場合、 `SerializationException` 例外を throw することでエラーを通知できます。
+
+
+```cpp
+struct Unit {
+    int hp;
+
+    void serialize(ln::Archive& ar) {
+        ar & LN_NVP(hp);
+        if (hp < 0) {
+            throw SerializeException(U"error!");
+        }
+    }
+};
+```
+
+
 Object の派生クラスのシリアライズ
 ----------
 
