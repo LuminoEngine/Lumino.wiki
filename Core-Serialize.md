@@ -97,7 +97,7 @@ struct Unit {
     void serialize(ln::Archive& ar) {
         ar & LN_NVP(hp);
         if (hp < 0) {
-            throw SerializeException(U"error!");
+            throw ln::SerializationException(U"error!");
         }
     }
 };
